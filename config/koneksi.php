@@ -1,11 +1,11 @@
 <?php
 
-$host = "db.seufwkortmywrvkuyglj.supabase.co";
-$port = "5432";
-$user = "postgres";
+$host = getenv('DB_HOST') ?: "db.seufwkortmywrvkuyglj.supabase.co";
+$port = getenv('DB_PORT') ?: "5432";
+$user = getenv('DB_USER') ?: "postgres";
 // PERHATIAN: Masukkan password database Supabase Anda di bawah ini
-$pass = "tabahmuhamad2"; 
-$db   = "postgres"; 
+$pass = getenv('DB_PASS') ?: "tabahmuhamad2"; 
+$db   = getenv('DB_NAME') ?: "postgres"; 
 
 $dsn = "pgsql:host=$host;port=$port;dbname=$db;sslmode=require";
 
